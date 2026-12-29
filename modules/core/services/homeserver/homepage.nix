@@ -89,7 +89,7 @@ in {
                     type = "glances";
                     url = "${baseUrl}${port}";
                     metric = "info";
-                    version = 4;
+                    version = 5;
                   };
                 };
               }
@@ -99,7 +99,7 @@ in {
                     type = "glances";
                     url = "${baseUrl}${port}";
                     metric = "sensor:Package id 0";
-                    version = 4;
+                    version = 5;
                   };
                 };
               }
@@ -109,7 +109,7 @@ in {
                     type = "glances";
                     url = "${baseUrl}${port}";
                     metric = "process";
-                    version = 4;
+                    version = 5;
                   };
                 };
               }
@@ -119,7 +119,7 @@ in {
                     type = "glances";
                     url = "${baseUrl}${port}";
                     metric = "network:enp2s0";
-                    version = 4;
+                    version = 5;
                   };
                 };
               }
