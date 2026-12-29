@@ -49,7 +49,7 @@
     */
   };
 
-  home.packages = [pkgs. hyprpicker];
+  home.packages = [pkgs.hyprpicker];
 
   services.hyprpolkitagent.enable = true;
 
