@@ -53,13 +53,10 @@ in {
         flags.noConfigWatch = true;
         shares = {
           directories = ["/var/lib/slskd/shared"];
-          cache = {
-            enabled = true;
-            storageMode = "disk";
-          };
+          cache.storage_mode = "disk";
         };
-        global.upload.slots = 1;
-        groups.default.upload.slots = 1;
+        transfers.upload.slots = 1;
+        transfers.groups.default.upload.slots = 1;
         soulseek.distributed_network.enabled = true;
         directories = {
           downloads = "/data/downloads/soulseek";
